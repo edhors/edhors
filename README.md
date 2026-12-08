@@ -13,8 +13,7 @@ I'm a Software Engineer with a focus on AI Agent Systems and full-stack web. Ski
 ## Other projects
 
 - **Task Manager MCP** — Model Context Protocol in Python for AI-agent communication and context workflows.
-- **Smart Trading System** — Automated trading (Python): data ingestion, strategy execution, real-time signaling.
-
+  
 ## Skills
 
 **Languages:** Python, Rust, Java, C/C++, JavaScript · **AI/ML:** PyTorch, LangChain, RAG, MCP · **Cloud & DevOps:** Docker, Kubernetes, Azure · **Tools:** Git, Linux, Bash. DeepLearning.AI certs (Supervised, Unsupervised, Recommenders, RL).
