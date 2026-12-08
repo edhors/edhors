@@ -14,7 +14,6 @@ I'm a Software Engineer with a focus on AI Agent Systems and full-stack web. Ski
 
 - **Task Manager MCP** — Model Context Protocol in Python for AI-agent communication and context workflows.
 - **Smart Trading System** — Automated trading (Python): data ingestion, strategy execution, real-time signaling.
-- **Repos:** [trading_bot1](https://github.com/edhors/trading_bot1) (Rust), [binance-spot-connector-rust](https://github.com/edhors/binance-spot-connector-rust), [aksCluster](https://github.com/edhors/aksCluster), [task-manager-mcp](https://github.com/edhors/task-manager-mcp), [edhors.github.io](https://github.com/edhors/edhors.github.io), [puc](https://github.com/edhors/puc), CSC301 (Java), [docs](https://github.com/edhors/docs) (MDX).
 
 ## Skills
 
